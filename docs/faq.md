@@ -14,7 +14,7 @@ A1.1：在 Slurm 作业调度系统中，调度器会为高优先级作业预留
 
 Q2.1：校外是否可以访问计算集群？
 
-A2.1：计算集群仅对校园网开放。教师用户可以使用[中国科学技术大学网络 OpenVPN 系统](https://openvpn.ustc.edu.cn/)在校外访问计算集群。
+A2.1：计算集群仅对校园网开放。校外用户可先通过 [iWAN 校园隧道](https://mail.ustc.edu.cn/notice/iwan/)接入校园网，再按照[集群登录指南](guideline/login.md)连接计算集群。教师用户也可以使用[中国科学技术大学网络 OpenVPN 系统](https://openvpn.ustc.edu.cn/)在校外访问计算集群。
 <del>无法使用学校 OpenVPN 系统的用户可以使用[中国科学技术大学 WebVPN 系统](https://wvpn.ustc.edu.cn/) 访问 SCOW 算力平台，
 通过网页 Shell 功能实现集群的访问。</del>
 其他用户可以使用<a href="https://vlab.ustc.edu.cn/" target="_blank" rel="noopener noreferrer"> Vlab 实验中心</a>的虚拟机，通过<a href="https://201.ustclug.org/dev/ssh/#port-forwarding" target="_blank" rel="noopener noreferrer"> SSH 端口转发</a>搭建跳板机，从而实现校外访问计算集群。

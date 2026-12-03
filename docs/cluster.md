@@ -17,7 +17,7 @@ icon: material/server
 | GPU 节点（A800）    | gpu[1-5]     | 2 * Intel Xeon Platinum 8358P CPU @ 2.60GHz, 1TB, NVIDIA A800 SXM4 8-GPU 80GB     | 5   |
 | GPU 节点（RTX4090） | gpu[6-8]     | 2 * Intel Xeon Gold 6426Y CPU @ 2.5GHz, 512GB, NVIDIA GeForce RTX 4090 8-GPU 24GB | 3   |
 | GPU 节点（L40）     | gpu[9-10]    | 2 * Intel Xeon Platinum 8360Y CPU @ 2.40GHz, 1TB, NVIDIA L40 8-GPU 48GB           | 2   |
-| GPU 节点（A100）    | gpu[11-21]   | 2 * Intel Xeon Platinum 8358P CPU @ 2.60GHz, 1TB, NVIDIA A100 SXM4 8-GPU 80GB     | 11  |
+| GPU 节点（A100）    | gpu[11-12]   | 2 * Intel Xeon Platinum 8358P CPU @ 2.60GHz, 1TB, NVIDIA A100 SXM4 8-GPU 80GB     | 2   |
 | 登录节点 / 管理节点     | login/master | 2 * Intel Xeon Gold 6226R CPU @ 2.90GHz, 384GB                                    | 1   |
 | 存储节点 1          | data1        | 2 \* Intel Xeon Silver 4310 @ 2.10GHz, 128GB, 36 \* 3.84TB SSD                    | 1   |
 | 存储节点 2          | data2        | 2 \* Intel Xeon Silver 4310 @ 2.10GHz, 128GB, 34 \* 16TB HDD                      | 1   |
@@ -29,9 +29,9 @@ icon: material/server
 | A800    | 8          | 55,296          | 3,456             | 77.6               | 2.496                          | 5   |
 | RTX4090 | 8          | 131,072         | 4,096             | 10.3               | 2.642                          | 3   |
 | L40     | 8          | 145,408         | 4,544             | 11.3               | 1.448                          | 2   |
-| A100    | 8          | 55,296          | 3,456             | 77.6               | 2.496                          | 11  |
+| A100    | 8          | 55,296          | 3,456             | 77.6               | 2.496                          | 2   |
 
-集群共包含 21 个 GPU 计算节点、168 张 GPU 加速卡，在忽略通信与并行效率损失的理想条件下，其 GPU 侧理论 FP64 峰值性能约为 1.30 PFLOPS，FP16 Tensor Core 理论峰值性能可达 50.758 PFLOPS。
+集群共配置 12 个 GPU 计算节点、96 张 GPU 加速卡。按单卡规格加总，GPU 侧理论 FP64 峰值性能约为 0.597 PFLOPS，非稀疏 FP16 Tensor Core 理论峰值性能约为 28.296 PFLOPS。
 
 ### 存储配置
 
@@ -49,7 +49,7 @@ icon: material/server
 | A800    | gpu[1-5]   | 128 核，1TB 内存，8 张 GPU 卡  | 5  | 推荐每申请 1 张 GPU 卡搭配申请 16 核 CPU 和 128 GB 内存 |
 | RTX4090 | gpu[6-8]   | 64 核，512GB 内存，8 张 GPU 卡 | 3  |  推荐每申请 1 张 GPU 卡搭配申请 8 核 CPU 和 64 GB 内存  |
 | L40     | gpu[9-10]  | 144 核，1TB 内存，8 张 GPU 卡  | 2  | 推荐每申请 1 张 GPU 卡搭配申请 18 核 CPU 和 128 GB 内存 |
-| A100    | gpu[11-21] | 128 核，1TB 内存，8 张 GPU 卡  | 11 | 推荐每申请 1 张 GPU 卡搭配申请 16 核 CPU 和 128 GB 内存 |
+| A100    | gpu[11-12] | 128 核，1TB 内存，8 张 GPU 卡  | 2  | 推荐每申请 1 张 GPU 卡搭配申请 16 核 CPU 和 128 GB 内存 |
 
 当前资源配置策略：
 
