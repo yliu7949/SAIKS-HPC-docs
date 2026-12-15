@@ -97,6 +97,9 @@ plugins:
       plugins:
         - typeset
 
+not_in_nav: |
+  /scow.md
+
 nav:
   - 首页: index.md
   - 前言: preface.md
@@ -110,7 +113,7 @@ nav:
     - 作业管理: guideline/slurm.md
     - 集群存储: guideline/storage.md
     - 常用软件: guideline/software.md
-  - SCOW 计算门户: scow.md
+  - BitaHub 计算门户: bitahub.md
   - 常见问题: faq.md
   - 深入学习: learn.md
 

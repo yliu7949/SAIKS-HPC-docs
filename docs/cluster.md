@@ -97,6 +97,22 @@ $$
     
     最终计算得出该作业费用为 288.003 元。
 
+## 查询历史作业费用 {#job-cost-history}
+
+!!! info "飞书账单查询地址：<a href="https://gleamore.feishu.cn/app/PwDubP7IsaHLymsnT5QcDdgfnce?pageId=pgeZlsIo96cYvGdf" target="_blank" rel="noopener noreferrer">https://gleamore.feishu.cn/app/PwDubP7IsaHLymsnT5QcDdgfnce?pageId=pgeZlsIo96cYvGdf</a>"
+
+在**账户账单概览**中选择账单账期和账户名，按用户名查看费用汇总。
+
+**飞书账单不实时更新**，近期结束的作业可能还未显示。
+
+如需核对单个作业的费用，请按作业号查询。
+
+1. 展开左侧菜单，进入**财务管理 → 作业消费明细**，在页面顶部选择对应的账期。
+2. 点击**筛选 → 添加条件**，选择 `JobID` 和“等于”，输入 Slurm 作业号。使用 BitaHub 时，作业号可在[任务记录](bitahub.md#job-status)的“调度器任务 ID”列查看。
+3. 在结果中查看“作业费用（元）”，并核对分区、作业用时、核心数和加速卡数。
+
+[![在飞书作业消费明细中筛选 JobID 等于 12345 的作业](https://cdn.gleamoe.com/saids/job-cost-filter.jpg){ width="554" }](https://cdn.gleamoe.com/saids/job-cost-filter.jpg)
+
 ## 费用充值 {#recharge-method}
 
 充值功能目前正在内部测试与流程拟定中。
